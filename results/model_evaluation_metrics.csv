@@ -1,0 +1,2 @@
+Accuracy,Precision,Recall,F1_Score,True_Negatives (Normal Correctly Clustered),False_Positives (Normal Flagged as Noise),False_Negatives (Leak Missed in Core Clusters),True_Positives (Leak Caught as Noise)
+0.7138,0.0856,0.0879,0.0867,9684,2009,1950,188

@@ -1,0 +1,16 @@
+DBSCAN WATER LEAKAGE DETECTION CLASSIFICATION REPORT
+============================================================
+
+                precision    recall  f1-score   support
+
+    Normal (0)       0.83      0.83      0.83     11693
+Leak Event (1)       0.09      0.09      0.09      2138
+
+      accuracy                           0.71     13831
+     macro avg       0.46      0.46      0.46     13831
+  weighted avg       0.72      0.71      0.72     13831
+
+
+Confusion Matrix:
+TN: 9684 | FP: 2009
+FN: 1950 | TP: 188

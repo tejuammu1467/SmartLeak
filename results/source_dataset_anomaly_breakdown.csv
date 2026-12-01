@@ -1,0 +1,5 @@
+Source_Dataset,Total_Readings,Candidate_Anomalies,Anomaly_Rate_%
+CleanData,9743,612,6.28
+LeakEvent1,1368,615,44.96
+LeakEvent2,1365,595,43.59
+LeakEvent3,1355,375,27.68

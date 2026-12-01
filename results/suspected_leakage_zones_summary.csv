@@ -1,0 +1,5 @@
+Monitoring_Zone,Pressure_Sensor,Flow_Sensor,Description,Mean_Anomaly_Intensity,Severe_Deviations_Count
+Zone 4 (DMA Inflow 4),Pressure 4 In,Water Flow 4,District Metered Area 4 Inlet Boundary,1.64,158
+Zone 1 (Pumping Station 1),Pressure 1 Out,Water Flow 1,Main Supply Outflow & Header Pressure,1.4,365
+Zone 2 (Distribution Area 2),Pressure 2 Out,Water Flow 2,Secondary Sub-Network Outflow,0.98,210
+Zone 3 (DMA Inflow 3),Pressure 3 In,Water Flow 3,District Metered Area 3 Inlet Boundary,0.96,141

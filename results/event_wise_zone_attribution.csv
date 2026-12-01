@@ -1,0 +1,4 @@
+Leak_Event,Anomalies_Detected,Most_Affected_Zone,Zone_Anomaly_Score
+LeakEvent1,615,Zone 1 (Pumping Station 1),1.75
+LeakEvent2,595,Zone 4 (DMA Inflow 4),2.98
+LeakEvent3,375,Zone 1 (Pumping Station 1),1.38
